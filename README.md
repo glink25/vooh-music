@@ -5,6 +5,8 @@ supports offline playback and cache management, and can connect to user-provided
 plug-ins. The application source code is maintained in a private repository; this public repository
 contains product information and signed Android releases only.
 
+[Official Vooh website](https://www.linkai.work/en/vooh) · [Link AI](https://www.linkai.work/en)
+
 ## Download
 
 - Android APK: [GitHub Releases](https://github.com/glink25/vooh-music/releases)
